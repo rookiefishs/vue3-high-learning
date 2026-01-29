@@ -1,0 +1,24 @@
+// 布局页css
+.layout-root {
+  position: relative;
+  padding: 20px;
+  padding-top: 20px;
+  .back-area {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-bottom: 1px solid #999;
+    height: 40px;
+    .back-btn {
+      font-size: 20px;
+      color: #000;
+    }
+    .route-name {
+      font-size: 20px;
+      font-weight: 400;
+    }
+  }
+  .demo-area {
+    margin-top: 10px;
+  }
+}

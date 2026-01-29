@@ -1,0 +1,13 @@
+// 快捷CSS
+@use './utils/quickMP.scss';
+// 全局公共CSS
+@use './global.scss';
+// 工具CSS
+@use './utils/utils.scss';
+// 页面过渡CSS
+@use './utils/pageAnimation.scss';
+
+// 首页CSS
+@use './pages/home.scss';
+// 布局页CSS
+@use './pages/layout.scss';

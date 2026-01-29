@@ -1,0 +1,69 @@
+// TODO: 这里用于生成 margin 与 padding 各个方向的边距 1-$max的css
+
+// 定义变量
+$prefix: 'm'; // 类名前缀
+$directions: (
+  // 方向缩写与属性值的映射关系（左）
+  'l': 'left',
+  // 方向缩写与属性值的映射关系（右）
+  'r': 'right',
+  // 方向缩写与属性值的映射关系（底部）
+  'b': 'bottom',
+  // 方向缩写与属性值的映射关系（顶部）
+  't': 'top'
+);
+$step: 1; // 步长
+$max: 249; // 最大值
+$min: -249; // 最小值
+$properties: (
+  // 属性缩写与属性名称的映射关系（外边距）
+  'm': 'margin',
+  // 属性缩写与属性名称的映射关系（内边距）
+  'p': 'padding'
+);
+
+// 循环生成margin,padding设置语句
+@each $dirKey, $dirValue in $directions {
+  @for $i from $min through calc($max / $step) {
+    @each $propKey, $propValue in $properties {
+      // 组合生成类名
+      $className: $propKey + $dirKey + $i * $step;
+      .#{$className} {
+        #{$propValue}-#{$dirValue}: #{$i * $step}px;
+      }
+      .#{$className}I {
+        #{$propValue}-#{$dirValue}: #{$i * $step}px !important;
+      }
+    }
+  }
+}
+
+// 最小的font-size
+$minFontSize: 10;
+// 最大的font-size
+$maxFontSize: 100;
+
+// 循环生成font-size
+@for $i from $minFontSize through $maxFontSize {
+  .fs#{$i} {
+    font-size: #{$i}px;
+  }
+  .fs#{$i}I {
+    font-size: #{$i}px !important;
+  }
+}
+
+// 最小的letter-spacing
+$minLetterSpacing: 1;
+// 最大的letter-spacing
+$maxLetterSpacing: 20;
+
+// 循环生成letter-spacing
+@for $i from $minLetterSpacing through $maxLetterSpacing {
+  .ls#{$i} {
+    letter-spacing: #{$i}px;
+  }
+  .ls#{$i}I {
+    letter-spacing: #{$i}px !important;
+  }
+}

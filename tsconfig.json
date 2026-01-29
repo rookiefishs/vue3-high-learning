@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "module": "esnext", // 或 "es2020", "es2022", "system", "node16", "node18", "nodenext"
+    "moduleResolution": "node",
+    "target": "esnext",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": ["vite/client"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.tsx", "src/**/*.vue", "src/types/vite-env.d.ts"]
+}

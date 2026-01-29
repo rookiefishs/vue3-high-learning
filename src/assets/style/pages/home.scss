@@ -1,0 +1,17 @@
+// 首页
+.demoList {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px;
+  .demoItem {
+    padding: 5px 10px;
+    font-size: 18px;
+    margin: 10px 5px;
+    cursor: pointer;
+  }
+  .demoCard {
+    padding: 5px 0px;
+  }
+}

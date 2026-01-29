@@ -1,0 +1,30 @@
+{
+  "name": "vue3-high-learning",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "element-plus": "^2.11.5",
+    "lodash": "^4.17.21",
+    "sass": "^1.93.2",
+    "sortablejs": "^1.15.6",
+    "unplugin-auto-import": "^20.2.0",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3",
+    "yarn": "^1.22.22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7",
+    "vue-tsc": "^3.1.0"
+  }
+}

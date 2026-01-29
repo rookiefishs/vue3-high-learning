@@ -1,0 +1,213 @@
+// 全局通用的CSS功能
+
+// 水平垂直居中 - 行
+.middleMostLine {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// 水平垂直居中 - 列
+.middleMostColumn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+// 不换行的两端对齐
+.noWrap {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+
+// 绝对定位控制的垂直水平居中
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+// 按钮鼠标
+.cursor {
+  cursor: pointer;
+}
+
+// 无鼠标特殊样式
+.noCursor {
+  cursor: default;
+}
+
+// 最大尺寸
+.maxSize {
+  width: 100%;
+  height: 100%;
+}
+
+// 最大宽度
+.maxWidth {
+  width: 100%;
+}
+
+// 最大高度
+.maxHeight {
+  height: 100%;
+}
+
+// 文字居中
+.textCenter {
+  text-align: center;
+}
+
+// 自动宽度
+.autoWidth {
+  width: auto !important;
+}
+
+// 全局普通按钮
+.normalButton {
+  width: 299px;
+  height: 131px;
+  padding-bottom: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+
+// 普通按钮在不同的语言环境下的设置
+.btn_en,
+.btn_ar {
+  font-size: 30px !important;
+  letter-spacing: 0px !important;
+  line-height: 30px !important;
+}
+
+// 字符超出省略号
+.showEllipsis {
+  white-space: nowrap; /* 禁止文本换行 */
+  overflow: hidden; /* 隐藏溢出部分 */
+  text-overflow: ellipsis; /* 显示省略号 */
+}
+
+// 强制一行显示
+.forceLine {
+  white-space: nowrap;
+}
+
+// 放在顶层的message消息
+.topZIndex {
+  z-index: 10006 !important;
+}
+
+// 全局通用滚动条
+.globalScrollBar {
+  &::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: #e4e7ed;
+    border-radius: 8px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #929394;
+    border-radius: 8px;
+  }
+}
+
+// 隐藏元素
+.hidden {
+  display: none;
+}
+
+// 超出内容不显示
+.ov {
+  overflow: hidden;
+}
+
+// 使当前元素位于顶层
+.top {
+  position: relative;
+  z-index: 1000;
+}
+
+// 自动宽度
+.autoWidth {
+  width: auto;
+}
+
+// 自动高度
+.autoHeight {
+  height: auto;
+}
+
+// 竖排文字
+.vertical {
+  writing-mode: vertical-lr;
+}
+
+// popover普通按钮
+.lightButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #03e9f4;
+  font-size: 18px;
+  transition: 0.3s;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border: 3px solid #03e9f4;
+  margin: 4.8px;
+  border-radius: 5px;
+}
+
+// popover按钮组
+.light_buttons {
+  display: flex;
+  flex-wrap: wrap;
+  .lightButton {
+    width: 22.5%;
+    height: 50px;
+    font-size: 22px;
+  }
+  .paramBtn_en {
+    width: auto;
+    padding: 0 10px;
+  }
+  .paramBtn_ar {
+    width: auto;
+    padding: 0 10px;
+  }
+}
+
+// 高亮禁用禁用按钮(注册为通用CSS,方便直接放到其他CSS中)
+%lightButton_disable {
+  background-color: #383a3a;
+  color: #7c7979;
+  border: 3px solid #046b70;
+  cursor: not-allowed;
+}
+.lightButton_disable {
+  // 使用上方注册的通用CSS
+  @extend %lightButton_disable !optional;
+}
+
+// 选择参数激活高亮按钮(注册为通用CSS,方便直接放到其他CSS中)
+%lightButton_active {
+  box-sizing: border-box;
+  background-color: #03e9f4;
+  color: #050801;
+  border: 3px solid #03e9f4;
+  box-shadow: 0 0 5px #03e9f4, 0 0 5px #03e9f4, 0 0 5px #03e9f4, 0 0 5px #03e9f4;
+}
+.lightButton_active {
+  // 使用上方注册的通用CSS
+  @extend %lightButton_active !optional;
+}
+
+// 禁用文字的颜色
+.disableColor {
+  color: #979595;
+}
